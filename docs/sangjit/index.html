@@ -30,10 +30,15 @@
             transition: opacity 0.45s ease, transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.45s;
             display: flex;
             flex-direction: column;
-            justify-content: center;
+            justify-content: flex-start;
             align-items: center;
-            padding: 1.5rem 2rem 4.5rem 2rem;
+            padding: 1.5rem 2rem 5rem 2rem;
             overflow-y: auto;
+        }
+
+        .slide > * {
+            margin-top: auto;
+            margin-bottom: auto;
         }
 
         .slide.active {
@@ -95,24 +100,24 @@
 
         <!-- SLIDE 2: Flow of the Day -->
         <section class="slide" data-slide="2">
-            <div class="w-full max-w-3xl">
-                <h2 class="text-3xl sm:text-4xl font-bold text-amber-300 mb-8 text-center">Flow of the day</h2>
+            <div class="w-full max-w-4xl">
+                <h2 class="text-2xl sm:text-3xl font-bold text-amber-300 mb-4 text-center">Flow of the day</h2>
 
-                <div class="space-y-4">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
                     <!-- 10.30 -->
-                    <div class="glass-card rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-start gap-2 sm:gap-6">
-                        <span class="text-amber-300 font-bold text-lg sm:text-xl min-w-[72px]">10.30</span>
-                        <div class="text-amber-50 text-base sm:text-lg font-medium">
+                    <div class="glass-card rounded-2xl p-4 flex flex-col gap-1.5">
+                        <span class="text-amber-300 font-bold text-lg">10.30</span>
+                        <div class="text-amber-50 text-base font-medium">
                             Davis and Family Arrives
                         </div>
                     </div>
 
                     <!-- 10.40 -->
-                    <div class="glass-card rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-start gap-2 sm:gap-6">
-                        <span class="text-amber-300 font-bold text-lg sm:text-xl min-w-[72px]">10.40</span>
+                    <div class="glass-card rounded-2xl p-4 flex flex-col gap-1.5 md:row-span-2">
+                        <span class="text-amber-300 font-bold text-lg">10.40</span>
                         <div class="text-amber-50 w-full">
-                            <p class="text-base sm:text-lg font-semibold mb-2 font-serif-sc">过大礼</p>
-                            <ul class="space-y-1.5 text-sm sm:text-base text-amber-50/90 list-disc list-inside">
+                            <p class="text-base font-semibold mb-1.5 font-serif-sc">过大礼</p>
+                            <ul class="space-y-1 text-sm text-amber-50/90 list-disc list-inside">
                                 <li><span class="font-serif-sc text-amber-200">聘礼</span> Davis's Family's Gifts</li>
                                 <li><span class="font-serif-sc text-amber-200">回礼</span> Jessica's Family's Gifts to Davis's Family</li>
                                 <li><span class="font-serif-sc text-amber-200">嫁妆</span> Jessica's Family's Gifts to J+D</li>
@@ -123,11 +128,11 @@
                     </div>
 
                     <!-- 11.00 -->
-                    <div class="glass-card rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-start gap-2 sm:gap-6">
-                        <span class="text-amber-300 font-bold text-lg sm:text-xl min-w-[72px]">11.00</span>
+                    <div class="glass-card rounded-2xl p-4 flex flex-col gap-1.5">
+                        <span class="text-amber-300 font-bold text-lg">11.00</span>
                         <div class="text-amber-50 w-full">
-                            <p class="text-base sm:text-lg font-semibold mb-2">Food arrives</p>
-                            <ul class="space-y-1.5 text-sm sm:text-base text-amber-50/90 list-disc list-inside">
+                            <p class="text-base font-semibold mb-1">Food arrives</p>
+                            <ul class="space-y-1 text-sm text-amber-50/90 list-disc list-inside">
                                 <li>Shift items off the table</li>
                                 <li>Prep food and eat!</li>
                             </ul>
@@ -135,11 +140,11 @@
                     </div>
 
                     <!-- 12.30 -->
-                    <div class="glass-card rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-start gap-2 sm:gap-6">
-                        <span class="text-amber-300 font-bold text-lg sm:text-xl min-w-[72px]">12.30</span>
+                    <div class="glass-card rounded-2xl p-4 flex flex-col gap-1.5 md:col-span-2">
+                        <span class="text-amber-300 font-bold text-lg">12.30</span>
                         <div class="text-amber-50 w-full">
-                            <p class="text-base sm:text-lg font-semibold mb-2">Finish</p>
-                            <ul class="space-y-1.5 text-sm sm:text-base text-amber-50/90 list-disc list-inside">
+                            <p class="text-base font-semibold mb-1">Finish</p>
+                            <ul class="space-y-1 sm:space-y-0 sm:flex sm:gap-8 text-sm text-amber-50/90 list-disc list-inside">
                                 <li>Davis and Family leave for relatives' houses</li>
                                 <li>Jessica and Family leave for aunt's house</li>
                             </ul>
@@ -293,6 +298,7 @@
 
                     <!-- Right: Clean transparent-background SVG item illustrations -->
                     <div class="hidden lg:flex lg:col-span-3 flex-col justify-between items-center glass-card rounded-2xl p-4 gap-3">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-amber-300/90 border-b border-amber-400/20 pb-1.5 w-full text-center">Examples</span>
                         <div class="flex flex-col items-center">
                             <!-- Ang Bao / Pin Jin SVG -->
                             <svg class="w-16 h-16 drop-shadow-md" viewBox="0 0 64 64" fill="none">
